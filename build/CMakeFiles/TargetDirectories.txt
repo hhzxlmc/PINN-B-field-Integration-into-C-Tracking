@@ -1,0 +1,4 @@
+/Users/hhzxlmc/Downloads/ONNX/PINN/build/CMakeFiles/bfield_nn.dir
+/Users/hhzxlmc/Downloads/ONNX/PINN/build/CMakeFiles/test_bfield.dir
+/Users/hhzxlmc/Downloads/ONNX/PINN/build/CMakeFiles/edit_cache.dir
+/Users/hhzxlmc/Downloads/ONNX/PINN/build/CMakeFiles/rebuild_cache.dir

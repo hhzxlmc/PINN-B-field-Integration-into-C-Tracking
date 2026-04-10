@@ -1,0 +1,2 @@
+/usr/bin/ar qc libbfield_nn.a CMakeFiles/bfield_nn.dir/src/BFieldPINN.cpp.o CMakeFiles/bfield_nn.dir/src/BFieldNN.cpp.o
+/usr/bin/ranlib libbfield_nn.a
